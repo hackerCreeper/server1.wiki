@@ -15,5 +15,5 @@ Copy the programs, paste them, and you're all set!
 To get it running, you need to launch three programs at once. How do you do that?
 It's simple. Command:
 
-`go run main.go server.go terminal.go`
+`go run main.go handler.go terminal.go`
 
